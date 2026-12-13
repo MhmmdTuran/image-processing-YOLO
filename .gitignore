@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Yerel ayarlar
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# LabelImg iç içe Git bilgisi
+labelImg/.git/
